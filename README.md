@@ -15,7 +15,7 @@ Ouvrir `index.html` dans un navigateur. Pour travailler avec un rechargement aut
 - Palette de couleurs suggérée
 - Itinéraires, carte du lieu et conseils de transport
 - Suggestions d’hébergements autour de Menthon-Saint-Bernard et à Annecy
-- Réponse à l’invitation via un formulaire Google, souhaitée avant le 30 novembre 2026
+- Réponse à l’invitation via un formulaire Google, souhaitée avant le 31 janvier 2027
 
 La réception est réservée aux adultes, à l’exception des enfants d’honneur qui y participent dans le cadre de leur rôle.
 
